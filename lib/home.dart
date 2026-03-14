@@ -6,13 +6,18 @@ class Home extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        appBar: AppBar(
-          title: Text("My First App"),
-          foregroundColor: Colors.white,
-          backgroundColor: Colors.blue[700],
-          centerTitle: true,
-        ),
-        body: Text("hello there")
-      );
+      appBar: AppBar(
+        title: Text("My First App", style: TextStyle(color: Colors.white ,fontWeight: FontWeight.bold)),
+        backgroundColor: Colors.blue[700],
+        centerTitle: true,
+      ),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Container(width: 100, color: Colors.blue, child: Text("One")),
+          Container(width: 200, color: Colors.green, child: Text("Two")),
+        ],
+      ),
+    );
   }
 }
