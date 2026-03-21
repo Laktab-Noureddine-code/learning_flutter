@@ -1,7 +1,6 @@
 import "package:flutter/material.dart";
-import "package:flutter_application_1/calculator.dart";
-
+import "package:flutter_application_1/todo.dart";
 
 void main() {
-  runApp(Calculator());
+  runApp(Todo());
 }
