@@ -1,7 +1,8 @@
 import "package:flutter/material.dart";
 
+
 void main() {
-  runApp(MaterialApp(home: Home()));
+  runApp(Home());
 }
 
 class Home extends StatelessWidget {
