@@ -1,8 +1,9 @@
 import "package:flutter/material.dart";
+import "package:flutter_application_1/counter.dart";
 
 
 void main() {
-  runApp(Home());
+  runApp(Counter());
 }
 
 class Home extends StatelessWidget {
