@@ -1,4 +1,5 @@
 import "package:flutter/material.dart";
+import "package:flutter_application_1/tasksPage.dart";
 
 class Todo extends StatefulWidget {
   const Todo({super.key});
@@ -40,6 +41,14 @@ class _TodoState extends State<Todo> {
                   itemBuilder: (context, index) {
                     return ListTile(
                       title: Text(tasks[index]),
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => Taskspage(task: tasks[index]),
+                          ),
+                        );
+                      },
                       trailing: IconButton(
                         onPressed: () {
                           setState(() {
